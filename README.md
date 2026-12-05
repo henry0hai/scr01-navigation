@@ -11,6 +11,16 @@ an APK and a standalone ADB installer. The application source code is private;
 this is not an open-source application. The project is not affiliated with
 Samsung, Google, or Nova Launcher. Only install APKs from a publisher you trust.
 
+## Screenshots
+
+Captured via ADB on the tested SCR01 running Android 11. The app interface is
+currently in Vietnamese. Click an image to see it at full resolution.
+
+| Nova Home | Recent-app switcher | Setup status |
+| --- | --- | --- |
+| [<img src="screenshots/nova-home.png" alt="Nova Launcher with the SCR01 Nav Recents, Home, and Back buttons" width="220">](screenshots/nova-home.png) | [<img src="screenshots/recent-apps.png" alt="Recent-app cards for Settings and Clock, with the Clear all button" width="220">](screenshots/recent-apps.png) | [<img src="screenshots/setup-status.png" alt="SCR01 Nav showing accessibility enabled, usage access granted, and Nova selected for Home" width="220">](screenshots/setup-status.png) |
+| Home opens Nova; hold it to reach Samsung's controls. | Tap a card to switch apps, or swipe it upward to dismiss. | Check permissions and the launcher used by Home. |
+
 ## Why this exists
 
 On the tested SCR01 firmware, the stock square button opens Samsung's launcher
